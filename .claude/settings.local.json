@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd \"/Users/Rushy/Desktop/Rushi/Fraud detection api\" && python3 -c \"import pandas as pd; xl = pd.ExcelFile\\('Hospital_Fraud_Detection.xlsx'\\); print\\(xl.sheet_names\\)\")",
+      "Bash(python3 --version && pip3 install pandas openpyxl fastapi uvicorn python-multipart 2>&1 | tail -5)"
+    ]
+  }
+}
